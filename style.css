@@ -1,22 +1,26 @@
 * {
   box-sizing: border-box;
 }
-html,
-body {
-  height: 100%;
-}
+
 body {
   margin: 0;
+  background: #fff;
   font-family: Arial, Helvetica, sans-serif;
-  background: #ffffff;
 }
+
+.frame {
+  width: min(1120px, calc(100% - 80px));
+  margin: 30px auto;
+}
+
 .topbar {
-  background: #e31b23;
   height: 110px;
+  background: #e31b23;
   display: flex;
-  align-items: center;
-  padding: 0 40px;
+  align-items: flex-start;
+  padding: 28px 0 0 40px;
 }
+
 .topnav {
   display: flex;
   gap: 45px;
@@ -26,32 +30,36 @@ body {
   height: 28px;
   background: #bfbfbf;
 }
-.page {
+
+.main {
+  margin-top: 18px;
   display: flex;
   gap: 18px;
-  padding: 18px 40px 40px 40px;
-  height: calc(100vh - 110px);
 }
+
 .sidebar {
   width: 165px;
   background: #08a0e5;
-  padding: 40px 32px;
+  padding: 36px 32px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 18px;
 }
+
 .side-item {
   height: 32px;
   background: #bfbfbf;
 }
+
 .content {
   flex: 1;
+  min-height: 420px;
   background: #22b14c;
-  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
 }
+
 .content-box {
   width: 430px;
   height: 200px;
